@@ -1,0 +1,2 @@
+# Microsoft endpoints (IPv4)
+# File generato automaticamente
